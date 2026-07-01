@@ -1,0 +1,70 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#FAF8F3;
+    color:#0B1F44;
+}
+
+.header{
+    background:#0B1F44;
+    color:white;
+    padding:50px 20px;
+    text-align:center;
+}
+
+.header h1{
+    font-size:36px;
+    color:#C9A24B;
+}
+
+.header p{
+    margin-top:10px;
+}
+
+.navbar{
+    background:white;
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    padding:15px;
+    box-shadow:0 2px 8px rgba(0,0,0,.1);
+}
+
+.navbar a{
+    text-decoration:none;
+    color:#0B1F44;
+    font-weight:bold;
+}
+
+.admin-btn{
+    color:#C9A24B;
+}
+
+.hero{
+    text-align:center;
+    padding:80px 20px;
+}
+
+.hero h2{
+    font-size:42px;
+    margin-bottom:20px;
+}
+
+.properties{
+    max-width:1200px;
+    margin:auto;
+    padding:40px 20px;
+}
+
+footer{
+    background:#0B1F44;
+    color:white;
+    text-align:center;
+    padding:25px;
+    margin-top:60px;
+}
